@@ -6,6 +6,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { runMncHunter } from "./mnc-hunter.mjs";
 import { runMatchScorer } from "./mnc-match-scorer.mjs";
+import { GERMANY_JOBS } from "../../scripts/inject-germany-jobs.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -181,21 +182,36 @@ export async function runMncDailyPipeline(options = {}) {
   console.log(`   - Root: ${rootReportPath}`);
   console.log(`   - Isolated: ${isolatedReportPath}`);
 
-  // Step 5: Export live jobs data for the GitHub Pages web portal
+  // Step 5: Export live jobs data for the GitHub Pages web portal (India MNCs + Germany EU Blue Card)
   const docsDir = path.join(__dirname, "../../docs");
+  const rootDir = path.join(__dirname, "../..");
   if (!fs.existsSync(docsDir)) {
     fs.mkdirSync(docsDir, { recursive: true });
   }
+
+  // Combine Germany EU Blue Card jobs and high-match India MNC jobs
+  const combinedPortalJobs = [...(GERMANY_JOBS || []), ...qualifiedJobs];
+
   const webDataJsPath = path.join(docsDir, "jobs-data.js");
   const webDataJsonPath = path.join(docsDir, "jobs.json");
-  const jsPayload = `// Auto-generated live jobs feed - ${dateStr}\nwindow.MNC_JOBS_DATA = ${JSON.stringify(qualifiedJobs, null, 2)};\n`;
+  const rootDataJsPath = path.join(rootDir, "jobs-data.js");
+  const rootDataJsonPath = path.join(rootDir, "jobs.json");
+
+  const jsPayload = `// Auto-generated live jobs feed with Germany EU Blue Card integration - ${dateStr}\nwindow.MNC_JOBS_DATA = ${JSON.stringify(combinedPortalJobs, null, 2)};\n`;
+  
+  // Write to docs/
   fs.writeFileSync(webDataJsPath, jsPayload, "utf-8");
-  fs.writeFileSync(webDataJsonPath, JSON.stringify(qualifiedJobs, null, 2), "utf-8");
-  console.log(`🌐 Web Portal Data Updated: ${webDataJsPath}`);
+  fs.writeFileSync(webDataJsonPath, JSON.stringify(combinedPortalJobs, null, 2), "utf-8");
+
+  // Mirror to root / for complete GitHub Pages compatibility
+  fs.writeFileSync(rootDataJsPath, jsPayload, "utf-8");
+  fs.writeFileSync(rootDataJsonPath, JSON.stringify(combinedPortalJobs, null, 2), "utf-8");
+
+  console.log(`🌐 Web Portal Data Updated (docs/ & root): ${webDataJsPath} (${combinedPortalJobs.length} total opportunities)`);
 
   return {
     dateStr,
-    totalJobs: qualifiedJobs.length,
+    totalJobs: combinedPortalJobs.length,
     rootReportPath,
     webDataJsPath
   };

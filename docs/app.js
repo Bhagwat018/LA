@@ -59,7 +59,7 @@
   // Tab Switcher
   window.switchTab = function (tab) {
     currentTab = tab;
-    const tabs = ["new", "applied", "starred"];
+    const tabs = ["new", "germany", "applied", "starred"];
 
     tabs.forEach((t) => {
       const btn = document.getElementById(`tab-${t}`);
@@ -138,15 +138,18 @@
 
   // Badge Counters
   function updateBadges() {
-    const newCount = allJobs.filter((j) => !appliedIds.has(j.id)).length;
+    const newCount = allJobs.filter((j) => !j.isGermany && !appliedIds.has(j.id)).length;
+    const germanyCount = allJobs.filter((j) => j.isGermany && !appliedIds.has(j.id)).length;
     const appliedCount = appliedIds.size;
     const starredCount = starredIds.size;
 
     const bNew = document.getElementById("badge-new");
+    const bGermany = document.getElementById("badge-germany");
     const bApplied = document.getElementById("badge-applied");
     const bStarred = document.getElementById("badge-starred");
 
     if (bNew) bNew.innerText = newCount;
+    if (bGermany) bGermany.innerText = germanyCount;
     if (bApplied) bApplied.innerText = appliedCount;
     if (bStarred) bStarred.innerText = starredCount;
   }
@@ -164,20 +167,32 @@
 
     return allJobs.filter((j) => {
       // Tab filter
-      if (currentTab === "new" && appliedIds.has(j.id)) return false;
-      if (currentTab === "applied" && !appliedIds.has(j.id)) return false;
-      if (currentTab === "starred" && !starredIds.has(j.id)) return false;
+      if (currentTab === "germany") {
+        if (!j.isGermany && j.country !== "germany") return false;
+        if (appliedIds.has(j.id)) return false;
+      } else if (currentTab === "new") {
+        if (j.isGermany || j.country === "germany") return false;
+        if (appliedIds.has(j.id)) return false;
+      } else if (currentTab === "applied") {
+        if (!appliedIds.has(j.id)) return false;
+      } else if (currentTab === "starred") {
+        if (!starredIds.has(j.id)) return false;
+      }
 
       // Text search
       if (searchVal) {
-        const fullContent = `${j.title} ${j.company} ${j.location} ${j.category} ${j.hubBadge}`.toLowerCase();
+        const fullContent = `${j.title} ${j.company} ${j.location} ${j.category} ${j.hubBadge} ${(j.matchedSkills || []).join(" ")}`.toLowerCase();
         if (!fullContent.includes(searchVal)) return false;
       }
 
       // Hub Filter
       if (hubVal) {
         const loc = (j.location || "").toLowerCase();
-        if (!loc.includes(hubVal)) return false;
+        if (hubVal === "germany") {
+          if (!j.isGermany && !loc.includes("germany") && !loc.includes("berlin") && !loc.includes("munich")) return false;
+        } else {
+          if (!loc.includes(hubVal)) return false;
+        }
       }
 
       // Stack Filter
@@ -189,6 +204,10 @@
 
       // Package Filter
       if (packageVal > 0) {
+        if (j.isGermany || j.country === "germany") {
+          // Germany salaries are Euro €55k-€100k which comfortably exceed ₹12-20 LPA
+          return true;
+        }
         const salaryText = j.estSalary || "";
         const matches = salaryText.match(/(\d+)/g);
         if (matches) {
@@ -292,16 +311,36 @@
           <span class="text-[11px] px-2.5 py-0.5 rounded-full border ${scoreBadge}">
             🎯 ${job.matchScore}% Match
           </span>
-          <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">
-            💰 ${job.estSalary}
+          <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-md ${job.isGermany ? 'bg-amber-50 text-amber-800 border-amber-300 font-bold' : 'bg-blue-50 text-blue-700 border-blue-200'}">
+            ${job.isGermany ? '💶 ' : '💰 '}${job.estSalary}
           </span>
           <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">
             📍 ${job.hubBadge}
           </span>
+          ${job.isGermany ? '<span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200">🇪🇺 Blue Card</span>' : ''}
           <span class="text-[11px] text-slate-500 ml-auto hidden sm:inline">
-            💼 2–5 Yrs Exp
+            💼 2.5–5 Yrs Exp
           </span>
         </div>
+
+        ${
+          job.visaEvidence
+            ? `
+        <!-- Verified Visa Sponsorship Quote -->
+        <div class="bg-emerald-50/70 border border-emerald-200/90 rounded-xl p-2.5 mb-3">
+          <div class="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-emerald-800 mb-1">
+            <svg class="w-3.5 h-3.5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            Verified Visa & Relocation Support
+          </div>
+          <p class="italic text-slate-700 text-xs font-medium pl-1 leading-relaxed border-l-2 border-emerald-500 ml-1">
+            "${job.visaEvidence}"
+          </p>
+        </div>
+        `
+            : ""
+        }
 
         <!-- Why You Fit Box -->
         <div class="bg-slate-50/80 border border-slate-200/90 rounded-xl p-3 mb-3">
@@ -356,7 +395,7 @@
               <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/>
               </svg>
-              <span>Copy Pitch</span>
+              <span>${job.isGermany ? '🇩🇪 Tailored Pitch' : 'Copy Pitch'}</span>
             </button>
           `
           }

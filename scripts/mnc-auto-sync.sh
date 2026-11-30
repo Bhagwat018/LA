@@ -22,8 +22,8 @@ node mnc-engine/scripts/mnc-daily-pipeline.mjs --fresh >> "$LOG_FILE" 2>&1 || {
   exit 1
 }
 
-# 2. Stage updated web portal and data files
-git add docs/ mnc-engine/data/ data/daily-report-mnc-*.md >> "$LOG_FILE" 2>&1
+# 2. Stage updated web portal and data files (both docs/ and root for GitHub Pages)
+git add docs/ index.html app.js jobs-data.js jobs.json scripts/inject-germany-jobs.mjs mnc-engine/data/ data/daily-report-mnc-*.md >> "$LOG_FILE" 2>&1
 
 # 3. Commit changes if any exist
 if git diff --staged --quiet; then
