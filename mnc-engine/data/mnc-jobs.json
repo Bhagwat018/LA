@@ -1234,5 +1234,61 @@
     "applied": false,
     "appliedDate": null,
     "firstDiscoveredDate": "2026-11-27"
+  },
+  {
+    "id": "bosch-744000164220669",
+    "company": "Bosch Group India",
+    "category": "Auto, IoT & Smart Manufacturing Tech",
+    "ats": "smartrecruiters",
+    "sourcePortal": "bosch",
+    "title": "IN_RBAI_Project Coordinator and Full stack developer_IN",
+    "location": "Bengaluru, KA, in",
+    "directApplyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
+    "descriptionSnippet": "",
+    "postedAt": "2026-11-30T03:46:17.540Z",
+    "discoveredAt": "2026-11-30T08:30:12.317Z",
+    "estSalary": "₹9 - ₹18 LPA",
+    "matchScore": 92,
+    "matchedSkills": [
+      "Full-Stack",
+      "Node.js",
+      "React.js / Next.js",
+      "REST APIs"
+    ],
+    "whyFit": [
+      "Matches **Invoicely** (Full-Stack Next.js + Node.js SaaS platform with automated billing & APIs).",
+      "Fits **SaveKit** (TypeScript + SQLite offline-first local data architecture)."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Bosch Group India's engineering team.",
+    "hubBadge": "Bangalore Tech Hub",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-11-30"
+  },
+  {
+    "id": "amazon-10607560",
+    "company": "Amazon & AWS India",
+    "category": "Global E-Commerce & Cloud Tech Giant",
+    "ats": "amazon",
+    "sourcePortal": "amazon",
+    "title": "Software Development Engineer II, Prime Video Sports",
+    "location": "Bengaluru, IND",
+    "directApplyUrl": "https://www.amazon.jobs/en/jobs/10607560",
+    "descriptionSnippet": "Prime Video is reimagining the live streaming experience, combining high-quality video delivery with interactive features across some of the world's most popular sports properties. We're looking for a Software Development Engineer to join our web engineering team and help build the next generation o",
+    "postedAt": "November 27, 2026",
+    "discoveredAt": "2026-11-30T08:30:13.742Z",
+    "estSalary": "₹18 - ₹42 LPA",
+    "matchScore": 70,
+    "matchedSkills": [],
+    "whyFit": [
+      "Matches **KickScore** and modern Next.js/React frontend architecture with 3+ years scale experience."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Amazon & AWS India's engineering team.",
+    "hubBadge": "Bangalore Tech Hub",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-11-30"
   }
 ]
