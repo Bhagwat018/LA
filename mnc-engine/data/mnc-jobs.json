@@ -1446,5 +1446,109 @@
     "applied": false,
     "appliedDate": null,
     "firstDiscoveredDate": "2026-12-02"
+  },
+  {
+    "id": "amazon-10619831",
+    "company": "Amazon & AWS India",
+    "category": "Global E-Commerce & Cloud Tech Giant",
+    "ats": "amazon",
+    "sourcePortal": "amazon",
+    "title": "Software Dev Engineer II, Amazon Commute Solutions, GREF Tech",
+    "location": "Hyderabad, IND",
+    "directApplyUrl": "https://www.amazon.jobs/en/jobs/10619831",
+    "descriptionSnippet": "The Global Real Estate and Facilities (GREF) Tech team, part of Finance Automation, develops services, products, and tools to enable Amazon's corporate real estate team to build and operate the company's global facilities in more than 60 countries, which is the largest corporate real estate footprin",
+    "postedAt": "December  3, 2026",
+    "discoveredAt": "2026-12-03T08:30:14.526Z",
+    "estSalary": "₹18 - ₹42 LPA",
+    "matchScore": 90,
+    "matchedSkills": [
+      "SDE-2 Core Engineering",
+      "Scalable Systems",
+      "Full-Stack Design"
+    ],
+    "whyFit": [
+      "Matches **KickScore** and modern Next.js/React frontend architecture with 3+ years scale experience."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Amazon & AWS India's engineering team.",
+    "hubBadge": "Hyderabad Tech Hub",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-12-03"
+  },
+  {
+    "id": "bosch-744000164950539",
+    "company": "Bosch Group India",
+    "category": "Auto, IoT & Smart Manufacturing Tech",
+    "ats": "smartrecruiters",
+    "sourcePortal": "bosch",
+    "title": "MS/EHS: Embedded Software Engineer [CCS]_2026",
+    "location": "bangalore, in",
+    "directApplyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164950539",
+    "descriptionSnippet": "",
+    "postedAt": "2026-12-03T04:36:37.477Z",
+    "discoveredAt": "2026-12-03T08:30:12.229Z",
+    "estSalary": "₹9 - ₹18 LPA",
+    "matchScore": 70,
+    "matchedSkills": [],
+    "whyFit": [
+      "Matches **KickScore** and modern Next.js/React frontend architecture with 3+ years scale experience."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Bosch Group India's engineering team.",
+    "hubBadge": "Bangalore Tech Hub",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-12-03"
+  },
+  {
+    "id": "bosch-744000164776278",
+    "company": "Bosch Group India",
+    "category": "Auto, IoT & Smart Manufacturing Tech",
+    "ats": "smartrecruiters",
+    "sourcePortal": "bosch",
+    "title": "2026/03: HW Developer (PS-DC Projects)",
+    "location": "bengaluru, in",
+    "directApplyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164776278",
+    "descriptionSnippet": "",
+    "postedAt": "2026-12-02T11:27:40.399Z",
+    "discoveredAt": "2026-12-03T08:30:12.229Z",
+    "estSalary": "₹9 - ₹18 LPA",
+    "matchScore": 70,
+    "matchedSkills": [],
+    "whyFit": [
+      "Matches **KickScore** and modern Next.js/React frontend architecture with 3+ years scale experience."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Bosch Group India's engineering team.",
+    "hubBadge": "Bangalore Tech Hub",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-12-03"
+  },
+  {
+    "id": "bosch-744000163963178",
+    "company": "Bosch Group India",
+    "category": "Auto, IoT & Smart Manufacturing Tech",
+    "ats": "smartrecruiters",
+    "sourcePortal": "bosch",
+    "title": "Embedded SW Developer",
+    "location": "bangalore, in",
+    "directApplyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163963178",
+    "descriptionSnippet": "",
+    "postedAt": "2026-11-27T05:25:01.350Z",
+    "discoveredAt": "2026-12-03T08:30:12.230Z",
+    "estSalary": "₹9 - ₹18 LPA",
+    "matchScore": 70,
+    "matchedSkills": [],
+    "whyFit": [
+      "Matches **KickScore** and modern Next.js/React frontend architecture with 3+ years scale experience."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Bosch Group India's engineering team.",
+    "hubBadge": "Bangalore Tech Hub",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-12-03"
   }
 ]
