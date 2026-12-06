@@ -1,4 +1,4 @@
-// Auto-generated live jobs feed with Germany EU Blue Card integration - 2026-12-04
+// Auto-generated live jobs feed with Germany EU Blue Card integration - 2026-12-06
 window.MNC_JOBS_DATA = [
   {
     "id": "de-augustus-product-engineer",
@@ -14,7 +14,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/augustus/product-engineer-berlin-476482",
     "descriptionSnippet": "Build modern banking infrastructure from scratch with TypeScript, React, and distributed APIs.",
     "postedAt": "2026-11-16T14:44:48.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.665Z",
+    "discoveredAt": "2026-12-06T08:46:04.502Z",
     "estSalary": "€70,000 - €100,000 / yr",
     "matchScore": 97,
     "matchedSkills": [
@@ -48,7 +48,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/limetax/founding-full-stack-engineer-ai-berlin-355747",
     "descriptionSnippet": "Build complete features across our TypeScript stack, with React on the frontend and NestJS on the backend.",
     "postedAt": "2026-11-20T10:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€65,000 - €85,000 / yr",
     "matchScore": 96,
     "matchedSkills": [
@@ -82,7 +82,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/n8n/senior-solutions-engineer-remote-europe-berlin-227807",
     "descriptionSnippet": "Architect AI workflow automations and integrations using TypeScript and modern web tech.",
     "postedAt": "2026-11-26T16:16:41.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€65,000 - €85,000 / yr",
     "matchScore": 95,
     "matchedSkills": [
@@ -116,7 +116,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/product-engineer-frontend-focus-munich-69998",
     "descriptionSnippet": "Build the missing layer in manufacturing data with modern React, TypeScript, and AI-native interfaces.",
     "postedAt": "2026-11-18T09:31:19.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€60,000 - €80,000 / yr",
     "matchScore": 95,
     "matchedSkills": [
@@ -150,7 +150,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/software-engineer-munich-258040",
     "descriptionSnippet": "Handle manufacturing data at scale, model factory ontologies, and build agentic AI systems.",
     "postedAt": "2026-11-10T15:10:59.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€60,000 - €85,000 / yr",
     "matchScore": 94,
     "matchedSkills": [
@@ -184,7 +184,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://sumup.com/careers/positions/8773687002?gh_jid=8773687002",
     "descriptionSnippet": "Build and scale localization platforms and automated translation systems across 38 global markets.",
     "postedAt": "2026-11-20T08:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€65,000 - €85,000 / yr",
     "matchScore": 95,
     "matchedSkills": [
@@ -218,7 +218,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://sumup.com/careers/positions/8794602002?gh_jid=8794602002",
     "descriptionSnippet": "Engineer mobile solutions and native hardware interfaces for POS card readers and payments devices.",
     "postedAt": "2026-11-22T08:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€68,000 - €90,000 / yr",
     "matchScore": 96,
     "matchedSkills": [
@@ -252,7 +252,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://sumup.com/careers/positions/8634748002?gh_jid=8634748002",
     "descriptionSnippet": "Build high-performance web products, design systems, and responsive merchant dashboards.",
     "postedAt": "2026-11-19T08:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€62,000 - €80,000 / yr",
     "matchScore": 94,
     "matchedSkills": [
@@ -286,7 +286,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://boards.greenhouse.io/contentful/jobs/8221365",
     "descriptionSnippet": "Build real-time personalization APIs and developer tooling using TypeScript, React, and Node.js.",
     "postedAt": "2026-11-21T09:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€70,000 - €90,000 / yr",
     "matchScore": 94,
     "matchedSkills": [
@@ -320,7 +320,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7978346003",
     "descriptionSnippet": "Build the agentic runtime orchestrating enterprise workflows and autonomous process intelligence.",
     "postedAt": "2026-11-18T10:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€70,000 - €95,000 / yr",
     "matchScore": 95,
     "matchedSkills": [
@@ -354,7 +354,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8000343003",
     "descriptionSnippet": "Design high-performance execution engines and microservices handling terabytes of business event logs.",
     "postedAt": "2026-11-19T10:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€70,000 - €95,000 / yr",
     "matchScore": 93,
     "matchedSkills": [
@@ -388,7 +388,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
     "descriptionSnippet": "Connect global transit operators with retailers like Google Maps and Booking.com using React and TypeScript.",
     "postedAt": "2026-10-25T00:14:39.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€65,000 - €85,000 / yr",
     "matchScore": 93,
     "matchedSkills": [
@@ -422,7 +422,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/ingestro/senior-frontend-engineer-gn-berlin-129314",
     "descriptionSnippet": "Take a leading role in building the frontend of our new data platform from scratch (0→1) using React and TypeScript.",
     "postedAt": "2026-10-05T10:43:45.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€60,000 - €80,000 / yr",
     "matchScore": 94,
     "matchedSkills": [
@@ -456,7 +456,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/jobs/companies/n8n/forward-deployed-engineer-emea-berlin-220154",
     "descriptionSnippet": "Work directly with high-growth customers to deploy and extend mission-critical n8n workflow systems.",
     "postedAt": "2026-11-18T19:27:11.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€65,000 - €85,000 / yr",
     "matchScore": 94,
     "matchedSkills": [
@@ -490,7 +490,7 @@ window.MNC_JOBS_DATA = [
     "directApplyUrl": "https://www.arbeitnow.com/visa-sponsorship-jobs",
     "descriptionSnippet": "Co-own the ML App codebase (React/TS SPA + Kotlin/Node backend services) backed by Balderton and Y Combinator.",
     "postedAt": "2026-11-20T10:00:00.000Z",
-    "discoveredAt": "2026-12-04T08:37:16.668Z",
+    "discoveredAt": "2026-12-06T08:46:04.503Z",
     "estSalary": "€58,000 - €78,000 / yr",
     "matchScore": 93,
     "matchedSkills": [
