@@ -1989,5 +1989,30 @@
     "applied": false,
     "appliedDate": null,
     "firstDiscoveredDate": "2026-12-10"
+  },
+  {
+    "id": "twilio-8003041",
+    "company": "Twilio",
+    "category": "Global Cloud Communications MNC",
+    "ats": "greenhouse",
+    "sourcePortal": "twilio",
+    "title": "Software Engineer (L2), Applied Search",
+    "location": "Remote - India",
+    "directApplyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
+    "descriptionSnippet": "",
+    "postedAt": "2026-12-10T10:29:48-05:00",
+    "discoveredAt": "2026-12-11T08:51:29.690Z",
+    "estSalary": "₹18 - ₹36 LPA",
+    "matchScore": 70,
+    "matchedSkills": [],
+    "whyFit": [
+      "Matches **KickScore** and modern Next.js/React frontend architecture with 3+ years scale experience."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Twilio's engineering team.",
+    "hubBadge": "Remote (Pan-India)",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-12-11"
   }
 ]
