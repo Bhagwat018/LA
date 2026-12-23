@@ -2798,5 +2798,36 @@
     "applied": false,
     "appliedDate": null,
     "firstDiscoveredDate": "2026-12-22"
+  },
+  {
+    "id": "bosch-744000168678530",
+    "company": "Bosch Group India",
+    "category": "Auto, IoT & Smart Manufacturing Tech",
+    "ats": "smartrecruiters",
+    "sourcePortal": "bosch",
+    "title": "Software Engineer_Full_Stack",
+    "location": "coimbatore, in",
+    "directApplyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
+    "descriptionSnippet": "",
+    "postedAt": "2026-12-23T05:01:59.148Z",
+    "discoveredAt": "2026-12-23T08:32:33.328Z",
+    "estSalary": "₹9 - ₹18 LPA",
+    "matchScore": 92,
+    "matchedSkills": [
+      "Full-Stack",
+      "Node.js",
+      "React.js / Next.js",
+      "REST APIs"
+    ],
+    "whyFit": [
+      "Matches **Invoicely** (Full-Stack Next.js + Node.js SaaS platform with automated billing & APIs).",
+      "Fits **SaveKit** (TypeScript + SQLite offline-first local data architecture)."
+    ],
+    "quickPitch": "I am a Senior Mobile & Full-Stack Developer with 3+ years of production experience building high-performance systems with React Native, React.js, Next.js, and Node.js. Notably, I engineered KickScore (scaling to 100k+ users with Hermes & WebSockets) and built enterprise native bridges for the TruVideo Automotive SDK. Given my background in end-to-end fullstack development and performance tuning, I would love to contribute to Bosch Group India's engineering team.",
+    "hubBadge": "India Tech Hub",
+    "expMatch": "2–5 Years (Matches Gopal's 3+ Yrs Exp)",
+    "applied": false,
+    "appliedDate": null,
+    "firstDiscoveredDate": "2026-12-23"
   }
 ]
